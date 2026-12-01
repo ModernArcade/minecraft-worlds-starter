@@ -1,0 +1,3 @@
+# Marks this folder as a Minecraft Assistant worlds repository.
+# Check it with: minecraft-assistant worlds check --worlds .
+schema_version: 1
