@@ -1,6 +1,6 @@
 # Minecraft Worlds Starter
 
-![Minecraft Worlds: your Minecraft worlds, builds, and modpacks in one place. Works with Minecraft Assistant, so every step is easy. Your world data managed in one place. Save your builds, then paste them in any world. Modpacks that set themselves up. Servers you can rebuild, upgrade and roll back.](assets/brand/minecraft-worlds-intro.png)
+![Minecraft Worlds: your Minecraft worlds, builds, and modpacks in one place. Works with Minecraft Assistant, so every step is easy. Your world data managed in one place. Save your builds, then share or paste them anywhere. Modpacks that set themselves up. Servers you can rebuild, upgrade and roll back.](assets/brand/minecraft-worlds-intro.png)
 
 A starting point for your own **worlds repository**: the folder where
 [Minecraft Assistant](https://github.com/ModernArcade/minecraft-assistant)
