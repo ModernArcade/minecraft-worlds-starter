@@ -5,9 +5,9 @@ A starting point for your own **worlds repository**: the folder where
 keeps your world records, protected areas, saved structures, and, later,
 server setups and modpacks.
 
-> **Status: placeholder.** This repository is a valid, empty worlds
-> repository for now. Example modpacks, structures, and recommended worlds
-> will be added as Minecraft Assistant supports each of them.
+> **Status: early.** This repository is a valid worlds repository with its
+> first example structure. Example modpacks and recommended worlds will be
+> added as Minecraft Assistant supports each of them.
 
 ## Start your own
 
@@ -21,6 +21,17 @@ server setups and modpacks.
    ```
 
 Your copy is yours to change. It never needs to merge with this one.
+
+## Structures
+
+Builds you can paste into your own worlds. Copy a file into your worlds
+repository's `structures/` folder, open your world on Minecraft Assistant's
+structure workbench, then type `//schem load <name>` and `//paste -a` in
+game. Each one pastes into the Minecraft version it was saved from, or newer.
+
+| Structure | What it is | Size (x × y × z) | Saved from | Licence |
+|---|---|---|---|---|
+| [gazebo-azalea](structures/gazebo-azalea.schem) | A gazebo of azalea and flowering azalea leaves on dark oak posts, with hanging lanterns, a stone brick floor, and flowers around it | 11 × 9 × 11 | Java 1.21.1 | MIT |
 
 ## What's planned
 
