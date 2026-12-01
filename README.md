@@ -60,4 +60,8 @@ permission. Each item's licence is listed with it.
 ## Licence
 
 The repository's own files are under the [MIT licence](LICENSE). Content
-added later may carry its own licence, stated next to it.
+added later may carry its own licence, stated next to it. The logo and images
+in [assets/brand/](assets/brand/README.md) are not covered by the MIT licence.
+
+Not an official Minecraft product. Not approved by or associated with Mojang
+or Microsoft. Minecraft is a trademark of Mojang Synergies AB.
